@@ -1,0 +1,7 @@
+services:
+  web:
+    image: ${IMAGE:?请在 .env 中设置 IMAGE}
+    container_name: cicd-demo-web
+    restart: unless-stopped
+    ports:
+      - "8080:80"
